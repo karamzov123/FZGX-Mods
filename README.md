@@ -33,14 +33,13 @@ They are about FZGX-Native. A mod's own page says what else it works with.
 | 🟡 partly | It also changes the console's program. A native port leaves that part out, so the mod may be incomplete or out of balance |
 | ✏️ rename | Its files first need the names of the game's files; the download explains which. Not tried |
 | 🖼️ textures | Pictures for the `textures` folder. Not tried |
-| ❌ | Does not work |
 | ❔ | Not known |
 
 Most mods were made for the USA version.
 
 ## Custom tracks
 
-New courses. Each takes the place of one of the game's own.
+New courses. Each takes the place of one of the game's own. To make your own, see [GX Forge](https://github.com/karamzov123/GX-Forge).
 
 | Track | By | Takes the place of | FZGX-Native |
 |---|---|---|---|
@@ -223,6 +222,7 @@ Packs that change several tunes. For single ones, see [all sounds on GameBanana]
 
 | Tool | By | |
 |---|---|---|
+| **[GX Forge](https://github.com/karamzov123/GX-Forge)** | karamzov123 | Plans and builds whole tracks in 3D: roads, tunnels, branches, gaps, pads, looks and the rivals' racing line, then races them at once in FZGX-Native or Dolphin. Windows and Linux |
 | [Manifold](https://github.com/RaphaelTetreault/ManifoldProject) | RaphaelTetreault | Makes and edits tracks, in Unity |
 | [gfz-cli](https://github.com/RaphaelTetreault/gfz-cli) | RaphaelTetreault | Reads and writes the game's file formats |
 | [GameCube.GFZ](https://github.com/RaphaelTetreault/GameCube.GFZ) | RaphaelTetreault | The same as a C# library |

@@ -1,0 +1,16 @@
+name: Suggest or correct a link
+description: A mod, track, texture pack or tool for F-Zero GX, or something wrong in the list
+body:
+  - type: input
+    id: link
+    attributes: { label: Link, description: "The author's own page. No ROMs or disc images.", placeholder: "https://gamebanana.com/mods/..." }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options: [Custom track, HD textures, Gameplay, Machine or pilot, New look for a track, Menu or story, Music, Tool, Guide, A correction, Please remove my mod]
+    validations: { required: true }
+  - type: textarea
+    id: notes
+    attributes: { label: Notes, description: "Who made it, and whether you tried it in FZGX-Native (version, system, region)" }

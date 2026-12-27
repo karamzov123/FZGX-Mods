@@ -28,7 +28,7 @@ They are about FZGX-Native. A mod's own page says what else it works with.
 
 | Sign | |
 |---|---|
-| ✅ tried | Races, menus or story chapters that use its files ran with it to the end (USA, Linux). Not every part of it was looked at. "From v0.2.2 on": v0.2.1 stops with it, and v0.2.2 is not released yet |
+| ✅ tried | Races, menus or story chapters that use its files ran with it to the end (USA, Linux). Not every part of it was looked at. "From v0.2.2 on": older versions stop with it |
 | 📁 files | It replaces files of the game, which is what the `mods` folder is for. Not tried |
 | 🟡 partly | It also changes the console's program. A native port leaves that part out, so the mod may be incomplete or out of balance |
 | ✏️ rename | Its files first need the names of the game's files; the download explains which. Not tried |

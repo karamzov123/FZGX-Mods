@@ -83,7 +83,6 @@ More are in the Dolphin forum under [Custom Texture Projects](https://forums.dol
 | [Mario Kart GX](https://gamebanana.com/mods/40474) | supersanicGX | ✅ tried |
 | [Dark Schneider's Revenge](https://gamebanana.com/mods/410532) | Emarcee | ✅ tried |
 | [F-Zero ZW](https://gamebanana.com/mods/435344) | Emarcee | ✅ tried |
-| [30 racers for Dolphin NetPlay](https://github.com/karamzov123/fzero-gx-online) | karamzov123 | ❌ for Dolphin only |
 
 ## Machines and pilots
 
